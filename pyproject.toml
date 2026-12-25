@@ -1,6 +1,6 @@
 [project]
 name = "qbittorrent-dual-boot-py"
-version = "0.1.0"
+version = "0.1.4"
 description = "Convert qBittorrent .fastresume save paths between Windows and POSIX for dual-boot setups"
 license = "GPL-3.0-or-later"
 license-files = ["LICENSE.txt"]
